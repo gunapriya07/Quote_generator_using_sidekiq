@@ -1,0 +1,7 @@
+<h1>Quotes</h1>
+
+<%= button_to "Generate Jobs", generate_quotes_path, method: :post, class: "btn btn-primary" %>
+
+<% if notice %>
+  <p style="color: green;"><%= notice %></p>
+<% end %>
